@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">SlatexPosCompose</string>
+
+    <string name="drawer_menu_description">Menu navigation button</string>
+    <string name="home">Home</string>
+    <string name="logout">Logout</string>
+
+    <string name="drawer_home_description">Menu navigation button</string>
+    <string name="drawer_order_history_description">Menu navigation button</string>
+    <string name="drawer_my_cash_description">Menu navigation button</string>
+    <string name="drawer_logout_description">Menu navigation button</string>
+    <string name="search_description">Search</string>
+    <string name="no_order_found">No Order Found</string>
+
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+</resources>

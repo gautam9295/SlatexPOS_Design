@@ -1,0 +1,28 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/item_parent"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_margin="2dp">
+
+    <ImageView
+        android:id="@+id/table_img"
+        android:layout_width="140dp"
+        android:layout_height="140dp"
+        android:scaleType="fitCenter"
+        android:src="@drawable/bg_rounded_stroke" />
+
+    <TextView
+        android:id="@+id/table_number"
+        android:layout_width="80dp"
+        android:layout_height="wrap_content"
+        android:ellipsize="end"
+        android:fontFamily="@font/sf_ui_display_bold"
+        android:gravity="center"
+        android:layout_gravity="center"
+        android:maxLines="2"
+        android:singleLine="false"
+        android:text="111"
+        android:textColor="@color/black"
+        android:textSize="16sp"
+         />
+</FrameLayout>

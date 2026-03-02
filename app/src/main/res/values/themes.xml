@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.SlatexPosCompose" parent="android:Theme.Material.Light.NoActionBar" >
+        <item name="android:windowSplashScreenBackground">@color/white</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@mipmap/ic_launcher_slatex</item>
+        <item name="android:windowSplashScreenIconBackgroundColor">@color/white</item>
+    </style>
+
+    <style name="CustomTimePickerTheme"
+        parent="Theme.MaterialComponents.DayNight.Dialog.Alert">
+
+        <!-- Colors -->
+        <item name="colorPrimary">@color/app_dark_blue</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSurface">@color/white</item>
+        <item name="colorOnSurface">@color/app_dark_blue</item>
+
+        <item name="colorSecondary">@color/app_dark_blue</item>
+        <item name="android:colorAccent">@color/app_dark_blue</item>
+
+        <!-- ✅ PUBLIC attributes only -->
+        <item name="android:windowMinWidthMajor">0%</item>
+        <item name="android:windowMinWidthMinor">0%</item>
+
+        <!-- Optional: reduce inset padding -->
+        <item name="android:insetLeft">16dp</item>
+        <item name="android:insetRight">16dp</item>
+        <item name="android:insetTop">16dp</item>
+        <item name="android:insetBottom">16dp</item>
+
+        <!-- TimePicker -->
+        <item name="materialTimePickerStyle">
+            @style/CustomMaterialTimePicker
+        </item>
+    </style>
+
+
+
+    <style name="CustomMaterialTimePicker" parent="ThemeOverlay.MaterialComponents.TimePicker">
+
+        <item name="android:windowBackground">@color/white</item>
+        <item name="colorSurface">@color/white</item>
+        <item name="colorOnSurface">@color/black</item>
+
+        <!-- Clock -->
+        <item name="clockHandColor">@color/black</item>
+        <item name="clockNumberTextColor">@color/black</item>
+
+        <!-- Selected time text -->
+        <item name="textAppearanceHeadline4">
+            @style/TimePicker_SelectedTime
+        </item>
+
+        <!-- AM / PM toggle -->
+        <item name="materialButtonOutlinedStyle">
+            @style/TimePickerToggleButtonStyle
+        </item>
+
+        <!-- OK / CANCEL -->
+        <item name="textAppearanceButton">
+            @style/TimePickerButtonText
+        </item>
+    </style>
+
+    <style name="TimePicker_SelectedTime" parent="TextAppearance.MaterialComponents.Headline4">
+        <item name="android:textColor">@color/black</item>
+    </style>
+
+
+    <style name="TimePickerToggleButtonStyle" parent="Widget.MaterialComponents.Button.OutlinedButton">
+        <item name="android:textColor">@color/black</item>
+        <item name="backgroundTint">@color/white</item> <!-- Normal button background (white) -->
+        <item name="android:checked">true</item> <!-- To highlight selected button -->
+    </style>
+    <style name="TimePickerButtonText" parent="TextAppearance.MaterialComponents.Button">
+        <item name="android:textColor">@color/black</item>
+    </style>
+
+    <style name="RoundedCorners" parent="ShapeAppearance.MaterialComponents.SmallComponent">
+        <item name="cornerSize">16dp</item>
+    </style>
+</resources>
